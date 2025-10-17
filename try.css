@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'open sans', sans-serif;
+   
+}
+body{
+    width: 100%;
+    background-color: bisque;
+    background-image: url(images/mobile/image-hero.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    @media(min-width: 769px) {
+        background-image: url(images/desktop/image-hero.jpg);
+    }
+}
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: wheat;
+    font-size: 1rem;
+}
+a:hover{
+    color: orange;
+}
+/* header */
+header{
+    width: 100%;
+    position: relative;
+    padding: 1rem 2rem;
+}
+.navbar{
+    width: 100%;
+    height: 60px;
+    max-width: 1200px;
+    margin: 1px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar .logo a{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: aliceblue;
+}
+.navbar .links{
+    display: none;
+    
+
+    @media(min-width: 769px) {
+        display: flex;
+        gap: 2rem;
+    }
+}
+.navbar .toggle_btn{
+    display: block;
+    @media(min-width: 769px) {
+        display: none;
+    }
+}
+.action_btn{
+    display: none;
+    background-color: aquamarine;
+    color: gray;
+    padding: 0.5rem 1rem;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: scale 0.5s ease-in-out;
+     @media(min-width: 769px) {
+        display: flex;
+    }
+}
+.action_btn:hover{
+    scale: 1.05;
+    color: cornflowerblue;
+}
+.action_btn:active{
+    scale: 0.95;
+}
+/* dropdown menu */
+.dropdown_manu{
+   position: absolute;
+   right: -11rem;
+   top: 60px; 
+   width: 300px;
+    @media(min-width: 769px) {
+        display: none;
+    }
+}
